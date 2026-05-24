@@ -1,0 +1,522 @@
+[
+  {
+    "id": 1,
+    "bin": "970415",
+    "code": "VIETINBANK",
+    "short_name": "VietinBank",
+    "name": "Ngân hàng TMCP Công thương Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 2,
+    "bin": "970436",
+    "code": "VIETCOMBANK",
+    "short_name": "Vietcombank",
+    "name": "Ngân hàng TMCP Ngoại Thương Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 3,
+    "bin": "970418",
+    "code": "BIDV",
+    "short_name": "BIDV",
+    "name": "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 4,
+    "bin": "970405",
+    "code": "AGRIBANK",
+    "short_name": "Agribank",
+    "name": "Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 5,
+    "bin": "970448",
+    "code": "OCB",
+    "short_name": "OCB",
+    "name": "Ngân hàng TMCP Phương Đông",
+    "transfer_supported": true
+  },
+  {
+    "id": 6,
+    "bin": "970422",
+    "code": "MBBANK",
+    "short_name": "MBBank",
+    "name": "Ngân hàng TMCP Quân đội",
+    "transfer_supported": true
+  },
+  {
+    "id": 7,
+    "bin": "970407",
+    "code": "TECHCOMBANK",
+    "short_name": "Techcombank",
+    "name": "Ngân hàng TMCP Kỹ thương Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 8,
+    "bin": "970416",
+    "code": "ACB",
+    "short_name": "ACB",
+    "name": "Ngân hàng TMCP Á Châu",
+    "transfer_supported": true
+  },
+  {
+    "id": 9,
+    "bin": "970432",
+    "code": "VPBANK",
+    "short_name": "VPBank",
+    "name": "Ngân hàng TMCP Việt Nam Thịnh Vượng",
+    "transfer_supported": true
+  },
+  {
+    "id": 10,
+    "bin": "970423",
+    "code": "TPBANK",
+    "short_name": "TPBank",
+    "name": "Ngân hàng TMCP Tiên Phong",
+    "transfer_supported": true
+  },
+  {
+    "id": 11,
+    "bin": "970403",
+    "code": "SACOMBANK",
+    "short_name": "Sacombank",
+    "name": "Ngân hàng TMCP Sài Gòn Thương Tín",
+    "transfer_supported": true
+  },
+  {
+    "id": 12,
+    "bin": "970437",
+    "code": "HDBANK",
+    "short_name": "HDBank",
+    "name": "Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh",
+    "transfer_supported": true
+  },
+  {
+    "id": 13,
+    "bin": "970454",
+    "code": "VIETCAPITALBANK",
+    "short_name": "VietCapitalBank",
+    "name": "Ngân hàng TMCP Bản Việt",
+    "transfer_supported": true
+  },
+  {
+    "id": 14,
+    "bin": "970429",
+    "code": "SCB",
+    "short_name": "SCB",
+    "name": "Ngân hàng TMCP Sài Gòn",
+    "transfer_supported": true
+  },
+  {
+    "id": 15,
+    "bin": "970441",
+    "code": "VIB",
+    "short_name": "VIB",
+    "name": "Ngân hàng TMCP Quốc tế Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 16,
+    "bin": "970443",
+    "code": "SHB",
+    "short_name": "SHB",
+    "name": "Ngân hàng TMCP Sài Gòn - Hà Nội",
+    "transfer_supported": true
+  },
+  {
+    "id": 17,
+    "bin": "970431",
+    "code": "EXIMBANK",
+    "short_name": "Eximbank",
+    "name": "Ngân hàng TMCP Xuất Nhập khẩu Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 18,
+    "bin": "970426",
+    "code": "MSB",
+    "short_name": "MSB",
+    "name": "Ngân hàng TMCP Hàng Hải Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 19,
+    "bin": "546034",
+    "code": "CAKE",
+    "short_name": "CAKE",
+    "name": "TMCP Việt Nam Thịnh Vượng - Ngân hàng số CAKE by VPBank",
+    "transfer_supported": true
+  },
+  {
+    "id": 20,
+    "bin": "546035",
+    "code": "UBANK",
+    "short_name": "Ubank",
+    "name": "TMCP Việt Nam Thịnh Vượng - Ngân hàng số Ubank by VPBank",
+    "transfer_supported": true
+  },
+  {
+    "id": 21,
+    "bin": "971005",
+    "code": "VIETTELMONEY",
+    "short_name": "ViettelMoney",
+    "name": "Tổng Công ty Dịch vụ số Viettel - Chi nhánh tập đoàn công nghiệp viễn thông Quân Đội",
+    "transfer_supported": false
+  },
+  {
+    "id": 22,
+    "bin": "963388",
+    "code": "TIMO",
+    "short_name": "Timo",
+    "name": "Ngân hàng số Timo by Ban Viet Bank (Timo by Ban Viet Bank)",
+    "transfer_supported": true
+  },
+  {
+    "id": 23,
+    "bin": "971011",
+    "code": "VNPTMONEY",
+    "short_name": "VNPTMoney",
+    "name": "VNPT Money",
+    "transfer_supported": false
+  },
+  {
+    "id": 24,
+    "bin": "970400",
+    "code": "SAIGONBANK",
+    "short_name": "SaigonBank",
+    "name": "Ngân hàng TMCP Sài Gòn Công Thương",
+    "transfer_supported": true
+  },
+  {
+    "id": 25,
+    "bin": "970409",
+    "code": "BACABANK",
+    "short_name": "BacABank",
+    "name": "Ngân hàng TMCP Bắc Á",
+    "transfer_supported": true
+  },
+  {
+    "id": 26,
+    "bin": "971025",
+    "code": "MOMO",
+    "short_name": "MoMo",
+    "name": "CTCP Dịch Vụ Di Động Trực Tuyến",
+    "transfer_supported": true
+  },
+  {
+    "id": 27,
+    "bin": "971133",
+    "code": "PVCOMBANKPAY",
+    "short_name": "PVcomBank Pay",
+    "name": "Ngân hàng TMCP Đại Chúng Việt Nam Ngân hàng số",
+    "transfer_supported": true
+  },
+  {
+    "id": 28,
+    "bin": "970412",
+    "code": "PVCOMBANK",
+    "short_name": "PVcomBank",
+    "name": "Ngân hàng TMCP Đại Chúng Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 29,
+    "bin": "970414",
+    "code": "MBV",
+    "short_name": "MBV",
+    "name": "Ngân hàng TNHH MTV Việt Nam Hiện Đại",
+    "transfer_supported": true
+  },
+  {
+    "id": 30,
+    "bin": "970419",
+    "code": "NCB",
+    "short_name": "NCB",
+    "name": "Ngân hàng TMCP Quốc Dân",
+    "transfer_supported": true
+  },
+  {
+    "id": 31,
+    "bin": "970424",
+    "code": "SHINHANBANK",
+    "short_name": "ShinhanBank",
+    "name": "Ngân hàng TNHH MTV Shinhan Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 32,
+    "bin": "970425",
+    "code": "ABBANK",
+    "short_name": "ABBANK",
+    "name": "Ngân hàng TMCP An Bình",
+    "transfer_supported": true
+  },
+  {
+    "id": 33,
+    "bin": "970427",
+    "code": "VIETABANK",
+    "short_name": "VietABank",
+    "name": "Ngân hàng TMCP Việt Á",
+    "transfer_supported": true
+  },
+  {
+    "id": 34,
+    "bin": "970428",
+    "code": "NAMABANK",
+    "short_name": "NamABank",
+    "name": "Ngân hàng TMCP Nam Á",
+    "transfer_supported": true
+  },
+  {
+    "id": 35,
+    "bin": "970430",
+    "code": "PGBANK",
+    "short_name": "PGBank",
+    "name": "Ngân hàng TMCP Thịnh vượng và Phát triển",
+    "transfer_supported": true
+  },
+  {
+    "id": 36,
+    "bin": "970433",
+    "code": "VIETBANK",
+    "short_name": "VietBank",
+    "name": "Ngân hàng TMCP Việt Nam Thương Tín",
+    "transfer_supported": true
+  },
+  {
+    "id": 37,
+    "bin": "970438",
+    "code": "BAOVIETBANK",
+    "short_name": "BaoVietBank",
+    "name": "Ngân hàng TMCP Bảo Việt",
+    "transfer_supported": true
+  },
+  {
+    "id": 38,
+    "bin": "970440",
+    "code": "SEABANK",
+    "short_name": "SeABank",
+    "name": "Ngân hàng TMCP Đông Nam Á",
+    "transfer_supported": true
+  },
+  {
+    "id": 39,
+    "bin": "970446",
+    "code": "COOPBANK",
+    "short_name": "COOPBANK",
+    "name": "Ngân hàng Hợp tác xã Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 40,
+    "bin": "970449",
+    "code": "LPBANK",
+    "short_name": "LPBank",
+    "name": "Ngân hàng TMCP Lộc Phát Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 41,
+    "bin": "970452",
+    "code": "KIENLONGBANK",
+    "short_name": "KienLongBank",
+    "name": "Ngân hàng TMCP Kiên Long",
+    "transfer_supported": true
+  },
+  {
+    "id": 42,
+    "bin": "668888",
+    "code": "KBANK",
+    "short_name": "KBank",
+    "name": "Ngân hàng Đại chúng TNHH Kasikornbank",
+    "transfer_supported": true
+  },
+  {
+    "id": 43,
+    "bin": "977777",
+    "code": "MAFC",
+    "short_name": "MAFC",
+    "name": "Công ty Tài chính TNHH MTV Mirae Asset (Việt Nam) ",
+    "transfer_supported": false
+  },
+  {
+    "id": 44,
+    "bin": "970442",
+    "code": "HONGLEONG",
+    "short_name": "HongLeong",
+    "name": "Ngân hàng TNHH MTV Hong Leong Việt Nam",
+    "transfer_supported": false
+  },
+  {
+    "id": 45,
+    "bin": "970467",
+    "code": "KEBHANAHN",
+    "short_name": "KEBHANAHN",
+    "name": "Ngân hàng KEB Hana – Chi nhánh Hà Nội",
+    "transfer_supported": false
+  },
+  {
+    "id": 46,
+    "bin": "970466",
+    "code": "KEBHANAHCM",
+    "short_name": "KEBHanaHCM",
+    "name": "Ngân hàng KEB Hana – Chi nhánh Thành phố Hồ Chí Minh",
+    "transfer_supported": false
+  },
+  {
+    "id": 47,
+    "bin": "533948",
+    "code": "CITIBANK",
+    "short_name": "Citibank",
+    "name": "Ngân hàng Citibank, N.A. - Chi nhánh Hà Nội",
+    "transfer_supported": false
+  },
+  {
+    "id": 48,
+    "bin": "970444",
+    "code": "CBBANK",
+    "short_name": "CBBank",
+    "name": "Ngân hàng Thương mại TNHH MTV Xây dựng Việt Nam",
+    "transfer_supported": false
+  },
+  {
+    "id": 49,
+    "bin": "422589",
+    "code": "CIMB",
+    "short_name": "CIMB",
+    "name": "Ngân hàng TNHH MTV CIMB Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 50,
+    "bin": "796500",
+    "code": "DBSBANK",
+    "short_name": "DBSBank",
+    "name": "DBS Bank Ltd - Chi nhánh Thành phố Hồ Chí Minh",
+    "transfer_supported": false
+  },
+  {
+    "id": 51,
+    "bin": "970406",
+    "code": "VIKKI",
+    "short_name": "Vikki",
+    "name": "Ngân hàng TNHH MTV Số Vikki",
+    "transfer_supported": false
+  },
+  {
+    "id": 52,
+    "bin": "999888",
+    "code": "VBSP",
+    "short_name": "VBSP",
+    "name": "Ngân hàng Chính sách Xã hội",
+    "transfer_supported": false
+  },
+  {
+    "id": 53,
+    "bin": "970408",
+    "code": "GPBANK",
+    "short_name": "GPBank",
+    "name": "Ngân hàng Thương mại TNHH MTV Dầu Khí Toàn Cầu",
+    "transfer_supported": false
+  },
+  {
+    "id": 54,
+    "bin": "970463",
+    "code": "KOOKMINHCM",
+    "short_name": "KookminHCM",
+    "name": "Ngân hàng Kookmin - Chi nhánh Thành phố Hồ Chí Minh",
+    "transfer_supported": false
+  },
+  {
+    "id": 55,
+    "bin": "970462",
+    "code": "KOOKMINHN",
+    "short_name": "KookminHN",
+    "name": "Ngân hàng Kookmin - Chi nhánh Hà Nội",
+    "transfer_supported": false
+  },
+  {
+    "id": 56,
+    "bin": "970457",
+    "code": "WOORI",
+    "short_name": "Woori",
+    "name": "Ngân hàng TNHH MTV Woori Việt Nam",
+    "transfer_supported": true
+  },
+  {
+    "id": 57,
+    "bin": "970421",
+    "code": "VRB",
+    "short_name": "VRB",
+    "name": "Ngân hàng Liên doanh Việt - Nga",
+    "transfer_supported": false
+  },
+  {
+    "id": 58,
+    "bin": "458761",
+    "code": "HSBC",
+    "short_name": "HSBC",
+    "name": "Ngân hàng TNHH MTV HSBC (Việt Nam)",
+    "transfer_supported": false
+  },
+  {
+    "id": 59,
+    "bin": "970455",
+    "code": "IBKHN",
+    "short_name": "IBKHN",
+    "name": "Ngân hàng Công nghiệp Hàn Quốc - Chi nhánh Hà Nội",
+    "transfer_supported": false
+  },
+  {
+    "id": 60,
+    "bin": "970456",
+    "code": "IBKHCM",
+    "short_name": "IBKHCM",
+    "name": "Ngân hàng Công nghiệp Hàn Quốc - Chi nhánh TP. Hồ Chí Minh",
+    "transfer_supported": false
+  },
+  {
+    "id": 61,
+    "bin": "970434",
+    "code": "INDOVINABANK",
+    "short_name": "IndovinaBank",
+    "name": "Ngân hàng TNHH Indovina",
+    "transfer_supported": false
+  },
+  {
+    "id": 62,
+    "bin": "970458",
+    "code": "UNITEDOVERSEAS",
+    "short_name": "UnitedOverseas",
+    "name": "Ngân hàng United Overseas - Chi nhánh TP. Hồ Chí Minh",
+    "transfer_supported": false
+  },
+  {
+    "id": 63,
+    "bin": "801011",
+    "code": "NONGHYUP",
+    "short_name": "Nonghyup",
+    "name": "Ngân hàng Nonghyup - Chi nhánh Hà Nội",
+    "transfer_supported": false
+  },
+  {
+    "id": 64,
+    "bin": "970410",
+    "code": "STANDARDCHARTERED",
+    "short_name": "StandardChartered",
+    "name": "Ngân hàng TNHH MTV Standard Chartered Bank Việt Nam",
+    "transfer_supported": false
+  },
+  {
+    "id": 65,
+    "bin": "970439",
+    "code": "PUBLICBANK",
+    "short_name": "PublicBank",
+    "name": "Ngân hàng TNHH MTV Public Việt Nam",
+    "transfer_supported": false
+  }
+]
