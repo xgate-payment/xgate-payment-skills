@@ -4,6 +4,10 @@
 
 **xGate Payment Skills** is an AI Agent Skill (designed for Cursor, GitHub Copilot, Claude, and other agentic AI tools) that helps developers instantly integrate automated bank transfers, generate VietQR codes, and handle payment webhooks securely in their projects.
 
+## Links & Resources
+- **xGate Homepage:** [https://xgate.vn/](https://xgate.vn/)
+- **VietQR API:** [https://qr.xgate.vn/](https://qr.xgate.vn/)
+
 ## Features
 - **VietQR Generation:** Automatically generates NAPAS-compliant VietQR codes dynamically via `qr.xgate.vn` API.
 - **Webhook Security:** Enforces strict HMAC-SHA256 signature validation to prevent spoofing. It explicitly guides agents to handle `Raw Body` correctly across different frameworks (Next.js, Express, etc.).
@@ -31,6 +35,10 @@ The AI will automatically read `SKILL.md` and execute the 5-step checklist preci
 # Kỹ năng AI: Tích hợp Thanh toán xGate (VietQR)
 
 **xGate Payment Skills** là một bộ kỹ năng (Skill) dành riêng cho các AI Agent (như Cursor, GitHub Copilot, Gemini, Claude) giúp lập trình viên tích hợp tự động hóa thanh toán chuyển khoản ngân hàng và VietQR vào dự án một cách nhanh chóng và bảo mật nhất.
+
+## Liên kết hữu ích
+- **Trang chủ xGate:** [https://xgate.vn/](https://xgate.vn/)
+- **API Tạo VietQR:** [https://qr.xgate.vn/](https://qr.xgate.vn/)
 
 ## Tính năng nổi bật
 - **Tạo mã VietQR:** Hướng dẫn AI tự động sinh link ảnh VietQR chuẩn NAPAS thông qua API `qr.xgate.vn`.
